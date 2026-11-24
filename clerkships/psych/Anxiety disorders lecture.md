@@ -45,4 +45,57 @@ note - specific phobia common in multiples
 social anxiety disorder
 - possible scrutiny by others
 - fears embarrassment or looking foolish 
-- <mark style="background: #FFF3A3A6;">fears restricted to public speaking or an</mark>
+- <mark style="background: #FFF3A3A6;">fears restricted to public speaking or any formal performance is "performance only" specifier</mark>
+- 6+ month 
+
+panic attacks 
+- onset of extreme anxiety + associated physical symptoms/conitive symptomes. 
+- peak rapidly but wax and wane before dissipating 
+- <mark style="background: #FFF3A3A6;">key - expected typically. in response to typically feared object or situation.</mark>
+- sometimes can be unexpected, no apparent reason. 
+r/o = in IOP , chest pain + heavy breathing 
+- hyperthyroidism 
+- hypoglycemia, caffiene/stimulants, pheochromocytoma, complex partial seizures, 
+- associated with mitral valve prolapse, meniere's disease , migraine, osa
+
+
+vasovagal response = blood injection injury specific!! for this phobia, unique in this way. 
+
+panic disorder needs 4 + of the criterion A 
+
+
+agoraphobia - set of situaitons like drivign car,flying in plane, either very large or enclosed places, or being away from home 
+- cognitions pertain to feeling trapped or incapacitated. 
+- <mark style="background: #FFF3A3A6;">if fears confined to just one of these situations = consider a specific phobia.</mark>
+- diagnosed irrespective of presence of panic disorder 
+- 6+ months 
+
+GAD - 
+- chronic worry about **many many things**
+- muscle tensions , physical symptoms like HA or GI distress is common 
+- a lot overlaps with SIG E CAPs, and then **rule that out to point towards anxiety**
+
+can happen due to other medical condition: 
+DSM:
+anxiety disorder due to another medical condition 
+- panic attacks/anxiety predominant in clinical picture
+- evidence from hx, physical, lab findings that support direct pathophys consequence of another conditons
+- disturbance not better explained by mental dz inclusive of delirium!
+
+
+a lotof times you're undertreating substance/medication-induced anxiety disorder
+- basically a lot of withdrawal is not being treated well. 
+
+<mark style="background: #FFF3A3A6;">tested a lot steroids/corticosteroid induced anxiety disorder</mark> 
+- can also cause anxiety disorders
+- a lot of prescribed mes from psych can cause anxiety disorders 
+
+treatment 
+- ssri , cbt first line 
+	- but there's also exposure therapy, cognitive processing therapy, emdr, accceptance and commitment therapy, psychodynamic psychotherapy 
+- dbt = more for borderline patient 
+
+
+use of buspirone - very specific to GAD
+*pregabalin has some evidence for anxiety*
+snris are fda approved for anxiety - these are often activating 
