@@ -113,3 +113,9 @@ substance use disorder quadrant -
 		- **conduct disorder - only dx with child onset or adolescent onset.** 
 	- in real life odd vs conduct is super difficult to dx, very nuanced. **look at the data -- ODD = ppl think kid can grow out; if they have conduct disorder = ppl treat the kid like a criminal ))): **
 	- think of the dx more of a motivational dz than a behavioral dz
+
+
+----
+11/30 
+
+f/u wiht parent - see if they're aware/
