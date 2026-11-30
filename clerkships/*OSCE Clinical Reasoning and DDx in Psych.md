@@ -61,7 +61,30 @@ if a pt who presents with criteria for mdd says
 primary domain: abnormal behavior 
 timeline - 3 months 
 hyperverbal, pressured speech, **flight of ideas very specific to mania** 
+note - poz for HIV and HSV and he's been feverish with elevated white count 
+- CT scan is great for psychosis - and mri - 
+- we see T2 and FLAIR notable for hyperintisities in medial temporal lobe = <mark style="background: #FFF3A3A6;">this is hsv encephalitis</mark>
+- JC virus is more of ppl on immunosuppressants not recently dx hiv just yet. more of aids definining illness 
+
 tangential is - long journey but never back to the point 
 circumstancial - comes back to the topics 
 
-delusional disorder = fixed false belief 
+paranoid delusional disorder = fixed false belief ; fbi is tracking me 
+paranoia = people are watching me and stuff ; less specific 
+grandiose delusions =  i own this multimillion dollar apartment complex 
+grandiosity = belief about myself, i have superpowers etc 
+
+---
+most common biases
+- anchoring - fixating mdd missing bipolar disorder. misdx - 
+	- we should deliberately seraching for disconfirming evidence
+- confirmation - supporting malingering, cherry picking facts = can have missed psychosis . 
+	- 
+- premature closure - dx schizophrenia without r/o subsequences - can show incomplete differential 
+	- keep multiple hypothesis 
+- availability - overcalling opioid withdrawal after seeing recent cases. overdx 
+	- use prevalence data 
+- diagnostic momentum - accepting borderline label without re-eval = shows stigmatization, don't carry over a bias with copy and pasting. 
+	- reassessing independently 
+- framing effect - downplay SI in "frequent flyers" =  missed risk assessment 
+	- stay objective 
