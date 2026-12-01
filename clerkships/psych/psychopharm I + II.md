@@ -175,3 +175,130 @@ NMS - dopamine blockagde
 - dantroline and bromocriptine used too 
 
 
+----
+
+27 yo - refractory mdd - citalopram, buproprion, aripiprazole 
+on day 2 - extreme anxiety and restlessness - new addition of aripiprazole (akathisia)
+- symptom reduction - **propranolol** - treatment for it 
+
+---
+
+41 yo F type 2 diabetes, gastroparesis , htn
+- severe neck spasms 
+- took new med of metoclopramide. 
+- treat this acutely - benztropine 
+- acute dystonia - seen metoclopramide - in eyes - ocular gyrate crisis ? 
+
+
+---
+32 yo - hx safd well ctrl with clozapine 
+- delusional and hallucinating 
+- distracted,
+- grimace during rom and abd exam, unable to describe any pain syndromes. 
+- longer period of time is done 
+	- fever, AMS, neuroleptic malignant syndrome - can't miss 
+	- it's hard! distinguish AMS vs psychosis. "busy buying groceries = AMX"
+- need to dc clozapine - stop it be supportive 
+dantrolene/bromocriptine is helpufl in this case. but mostly supportive features. 
+---
+77 yo M - paranoid schizophrenia, htn, gerd, sinusitis
+acute onset confusion 3 days after recent medication change 
+- anticholinergic effects = low potency antipsychotic effects = 
+- haldol = higher potency 
+- thioridazine = lower potency 
+- look into potencies and directions of movements 
+- if you have higher affinity for dopamine, lower anticholinergic effects. 
+---
+50 yo M confusion, dizziness, unsteady gait, difficulty speaking 
+said he got "food poisoning day b4 and unable to eat or drink"
+acute management - thiamine IV for high dose (prevent wernicke's)
+- low albumin, platelets, anemia , no diff but anemia. 
+- withdrawal potentially of alcohol 
+---
+35 yo M presenting req detox after oxycodone - 
+- mild tremors, anxiety, n/v 
+- preferred med to manage opioid withdrawal 
+- - clonidine - we can't take away pain of opioid withdrawal ): 
+- not give narcan - it puts them in even worse withdrawal 
+gabapentin - might be used more in psych units - in musc culture ot used it - used for anxiety, neuropathy ; but only fda approval for type of pain and adjunct seizures 
+
+--- 
+
+10 yo - agitation, odd mouth movements, paranoia. 
+found kid in the state - felt bugs crawling on him 
+- methylphenidate - stimulant feelings - tactile hallucinations are the biggest one 
+- **formications = actual word for tactile hallucinations**
+
+---
+
+took too much of sleeping med - alert but confused, hot and blurry vision, dry membranes, high hr, and distended bladder 
+- hydroxyzine - note - this is something that everyone has pretty much as needed. 
+
+---
+
+acu =- symptoms of psychosis, mania, rapid speech, flight of ideas, no sleep. 
+medication combos that caused this - probably -
+- **it's C = phenelzine + doxepin - an maoi and a TCA!!!**
+- on initial interview - he was visual hallucinations and symmetrical jerking movements of upper extremities. 
+
+valproic acid + lamotrigine
+- depakote will inhibit lamotrigine metabolism 
+---
+
+66 yo F hx bipolar affective dz - lithium od. 
+following gastric lavage + bowel irrigation with polyethylene glycol we should 
+- emergent hemodialysis 
+- **on the test - any lithium lvl 4+ higher = hemodialyis**
+
+---
+325 aspirin 
+- after acute stabliization including activated charcoal and gastric lavage 
+- - we should <mark style="background: #FFF3A3A6;">sodium bicarbonate - they told you it's aspirin, and make sure to look at the labs.</mark>
+- metabolic acidosis - pH low, respiratory alkalosis 
+- - when you have acidotic situaiton - you need sodium bicarb. 
+- use n-acetylcysteine with tylenol instead. 
+
+---
+
+17 yo F - 
+- cyanosis, pupils at 1 mm and minimally reactive, crackles on lung exam 
+- oxycodone 
+
+note - methadone is given in a clinic prescribed - you have to confirm their dose at the methadone clinic. full agonist. have to go everyday in a line to get that medicine - really hard for anyone to do. 
+
+but uncommon is the 30 day supply given for chronic pain related stuff. 
+
+---
+
+68 yo F - f/u of labs 
+medications caused some lab abnormalities - of the tsh being high 
+- worried about lithium cuasing it 
+
+---
+6 yo M - adhd AND tics possibly 
+- guanfacine
+- and also not methylphenidate we're careful with stimulants 6 or under unless there's actual safety concerns. 
+---
+
+54 yo M - htn, partia complex seizures. gerd 
+- neurovegetative syndrome and siucide. 
+- started on citalopram 
+most inappropriate to try: buproprion - lwoers seizure threshold 
+
+---
+
+20 yo M - withdrawn and no hygiene + schoolwork. 6 mo later - delusions of being followed. 
+best initial choice for treatment 
+- risperidone 
+- we have dx with schizophrenia 
+
+---
+
+28 yo F - bipolar affective dz - 33 wks pregnancy -
+- not in restraints - and was disorganized, mania and delusional. 
+- acutely maybe we can give: haldol?
+---
+
+42 F primary insomnia - difficulty falling asleep 
+- best med after sleep hygiene 
+- zaleplon? 
