@@ -3,26 +3,25 @@ Christine Talbot-bond
 Mandy Mims = 3rd yr clinical curriculum coordinator 
 Latia Dorsett - 4th yr clinical curri ulum coordinator 
 
-
-
 May 10th - monday = this is 4th yr orientation 
 taught: 
 - handoffs, managing consults, writing orders and DC summaries 
 career planning - review mapping, math, MSPE and ERAS overview 
 
-
 required
 - 1 sub-i at musc (4 wks)
-- 1 critical care - 4 wks 
-- geriatrics 4 = runs with CC
-- 1 essentials of emergency medicine = 4 = this is reduced with any 3rd yr delay ; this is perf with any interview season 
+- 1 critical care - 4 wks  at musc location 
+- geriatrics 4 = runs with CC, musc rotation 
+- 1 essentials of emergency medicine = 4 wks = this is reduced with any 3rd yr delay ; this is perf with any interview season ; at musc rotation 
+	- 2 wks worth of curriculum, less required time. 
 - electives = 2-4 wks each, 24 wks 
-- internship 101 = 2 wks = very well used when we're studying 
+- internship 101 = 2 wks = very well used when we're studying , at musc
 - protected time, which is reduced for us. 
 	- board prep step 2 
 	- interviews
 	- balance off cycle aways in your schedule
 	- major life events 
+
 
 must do sub-i in chs and then in a diff place. 
 summer breaks from 5/17 - 5/31 
@@ -36,7 +35,7 @@ commencement week 5/8/28
 entering block 1 vs block 1b
 - 1b is clerkship being 5/10 - 6/21 - basically eats up orientation, summer week, and block 1b. 
 - - leaves with 2 wks of scheduled break 
-- so i dont actually have a summer break, but 2 wks fo protected time. 
+- so i dont actually have a summer break, but 2 wks of protected time. 
 - **i will attend clerkship orientation INSTEAD at may 10th, provided with materials i missed on 4th yr orientation and then make up it....** asynchronyously 
 
 complete no more than 16 wks in the same specialty 
@@ -56,6 +55,7 @@ more about sub-I
 critical care rotation 
 - can be musc/anmed, florence
 - 4 wks in ICU - in dep of med, peds, anesthesiology, neurosurg, and surgery 
+- doesn't count towards your 16 wks in that specialty max. 
 - they have ICU in the course name 
 - required geriatric course is simultaneously with scheduled ICU 
 
@@ -64,6 +64,7 @@ essentials of emergency med
 - idea of this = max flexibility - more for protected time. 
 - 2 wks of credit/work over 4 wk time frame. 
 - can't have evyer single person take it in november. 
+- not included in 16 wks 
 
 only requiest 2 most important days you need off for EM
 - present on the first day of rotation - required didactics
@@ -93,13 +94,23 @@ info - interest group meets, department-specific meets, virtual/in-person meets 
 
 
 dev scholarly skills elective
-- 2 or 4 wk design your own = most commony research. 
-- 80 hrs/2 wks, 160 hrs/4 wks 
+- 2 or 4 wk design your own = most commonly research. can also be in med ed, public health, etc. 
+- application only - serves as a flexible block. 
+- 80 hrs/2 wks, 160 hrs/4 wks is the proposed work. 
 - academic med is it too 
-- meet with mentor 4x during semester 
-- app due aprl 1 for summer 2027 , elective scheduled in blocks 1/2/3 
+- meet with mentor 4x during the period of time. but it's **one semester long.** 
+- app due april 1 for summer 2027 , elective scheduled in blocks 1/2/3 
 - or june 1 for fall 2027 = 4,5,6,7 
-- november 1 for spring 2028, block 8/9/10/11
+- November 1 for spring 2028, block 8/9/10/11; work due in the between of internship 101 (which is bt 10-11 block)
+- not part of 16 wk maximum of that specialty  
+- **COM3 general course - we see an old application form - has a revised one in JAN 2027** 
+- your mentor MUST be current musc faculty member      
+
+design your own clinical elective - can be with physician mentor currrent faculty 
+- submit 60 days prior to anticipated start
+- - you're responsible for everything. 
+- contribute to the max number of wks for specialty 
+- can't be designed to put us into a clinical space or team or soemthing with a full complement of students lol 
 
 proposed work product = submit to mentor + deans office at conclusion of semester in which it is scheduled. 
 	deliverable = poster, abstract submissions, etc
@@ -150,6 +161,7 @@ major assessments during 4th yr
 focus on OSCES = CCX3 is MUSC specific 
 	can be later in late june or may 
 	occurs end of 3rd yr. 
+	CCX 3 prep session mar 3, 4-5 pm 
 STEP 2 - national 
 
 NBME Clinical science self assessment = <mark style="background: #FFF3A3A6;">we have one voucher ... given more info in spring. assesses readiness for step 2</mark>
