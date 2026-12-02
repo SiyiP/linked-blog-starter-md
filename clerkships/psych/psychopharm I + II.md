@@ -302,3 +302,11 @@ best initial choice for treatment
 42 F primary insomnia - difficulty falling asleep 
 - best med after sleep hygiene 
 - zaleplon? 
+
+---
+testosterone increases chance of inducing bipolar manic/hypomanic relapse in BPAD - 
+- anabolic steroid use seen 
+
+current guidance - taper hrt if it's a home medication
+expression of individual opinion in opposition to the law = you're gonna get fired 
+
