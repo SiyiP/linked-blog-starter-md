@@ -21,6 +21,11 @@ required
 	- interviews
 	- balance off cycle aways in your schedule
 	- major life events 
+	- note - i'm starting my final clerkship in block 1, so we have used up 2 wks of protected time in block 1A, jun 7-18 
+	- and then we can chose to use the rest of protected time right after? in time for step 2? 
+	- or we can straight up just start it 
+	- <mark style="background: #FFF3A3A6;">note - up t 6 wks of my PT can be scheduled in 2 or 4 wk increments.</mark>
+	- sometimes they give end of the yr PT. (major life events, etc b4 intern year)
 
 
 must do sub-i in chs and then in a diff place. 
@@ -78,12 +83,21 @@ internship 101 - from march 27 2028 - apr 7th 2028.
 all courses in catalog = count to elective wks 
 <mark style="background: #FFF3A3A6;">new catalog posted in december</mark>
 
-florence = requires pre-approval - process to request pre-approval in jan 
+**florence = requires pre-approval - process to request pre-approval in jan** 
 - housing provided
 - scholarship provided, 1k per week 
 - not a stipend - sent to FinAid to reduce student debt
 - keep in mind EM = only 2 clinical wks 
 - <mark style="background: #FFF3A3A6;">3 courses completed in regional health network - earn community health distinction that's included on the CV!!! </mark>
+- emed, int med subspecialties, medical ICU, and gen neurology, and urology ]
+- you can take essentials of emergency med at florence. 
+- if you do 3 courses in regional health network, we will get community health distinction that can be included on your CV. 
+
+pre-approval courses
+- certain specialties that are limited. sometiems it's an audition, other times its j limited space or ppl 
+- FAMMD preceptor - all blocks 
+- inpatient FM - sub-i, all blocks. 
+- PEDS xxx - rural child health and advocacy all blocks 
 
 electives scheduling
 - start thinking of LORs... what rotations are good 1 on 1s with attendign?
@@ -122,6 +136,9 @@ requesting for pre-approval - medhub survey first week of jan 2027
 <mark style="background: #FFF3A3A6;">- notif of assigned pre-approved courses - mid-to-late jan </mark>
 - gen preferencing for all other courses, via E val during last week of jan 
 - DRAFT schedules released by <mark style="background: #FFF3A3A6;">mid march</mark>
+- there's consideration of costs to look to budget with 
+- many programs on their own school website have info for you - about what they need. 
+- away rotations on brightspace - information and resource 
 
 4th yr schedules - preferenced and built b4 confirmed aways, approved dev scholarly skills electives. starting point and might change many times 
 
@@ -136,6 +153,10 @@ rotation at LCME and ACGME accredited programs
 - confirm all away offers / acceptances at Dean's office. 
 - they count to the 16 wk max in single specialty 
 - rotations must be approved and on schedule to be covered by malpractice insurance 
+- you need a good professional photo eventuallly 
+- bgd check 
+- saliva screen 
+- proof of step 1 pass 
 
 VSLO - visiting student learning opportunities = portal service of AAMC
 - 300 programs - centalized
@@ -182,3 +203,6 @@ step 2
 <mark style="background: #FFF3A3A6;">- register by mar 15 and must take by september 1 or within 4 months of completing 3rd year requiremets </mark>
 
 review courses and old catalog and then think about potential schedule. new catalog is in devember 
+
+
+
